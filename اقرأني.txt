@@ -1,0 +1,13 @@
+خطوات رفع المشروع وبناء APK على GitHub
+=======================================
+1) فك الضغط عن الملف.
+2) ادخل github.com > New repository > سمّيه أي اسم > Create repository.
+3) اضغط "uploading an existing file" واسحب كل محتويات المجلد (مش المجلد نفسه) واضغط Commit changes.
+   - لازم يتحمل معاهم مجلد ".github" . لو مجلد ".github" مظهرش بعد الرفع،
+     اعمل الملف يدويًا: Add file > Create new file > اكتب الاسم:
+     .github/workflows/build-apk.yml
+     وانسخ جواه محتوى الملف build-apk.yml الموجود في المجلد ده.
+4) افتح تبويب Actions > Build APK > Run workflow.
+5) بعد 10-15 دقيقة افتح الـ run ونزّل tweetcard-apk من Artifacts، فك الضغط، وثبّت الـ APK.
+
+لتغيير صورتك الشخصية الافتراضية: استبدل الملف assets/images/ahmed-profile.png بصورتك (بنفس الاسم).
